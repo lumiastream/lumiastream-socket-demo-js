@@ -21,6 +21,6 @@
 		"sockette": "^2.0.6"
 	},
 	"optionalDependencies": {
-		"ws": "^8.17.1"
+		"ws": "^8.23.0"
 	}
 }
